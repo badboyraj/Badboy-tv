@@ -1,10 +1,3 @@
-EXTM3U
-
-# Playlist Name: 
-# Last Update:
-# Facebook Page:
-# Telegram:
-
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://imgur.com" group-title="Bangladeshi",Ananda TV (720p)
 https://ncare.live
@@ -26,6 +19,8 @@ https://doyeltv.com
 https://ekusheyserver.com
 #EXTINF:-1 tvg-logo="https://imgur.com" group-title="Bangladeshi",JonmoBhumi TV (720p)
 https://ncare.live
+#EXTINF:-1 tvg-logo="https://dpdns.org" group-title="Bangladeshi",JTBS Classic
+https://dpdns.org
 #EXTINF:-1 tvg-logo="https://jagobd.com" group-title="Bangladeshi",Matribhumi TV (720p)
 http://playmax.live
 #EXTINF:-1 tvg-logo="https://imgur.com" group-title="Bangladeshi",My TV (Bangladesh) (480p)
@@ -36,6 +31,8 @@ https://ncare.live
 http://158.69.24
 #EXTINF:-1 tvg-logo="https://imgur.com" group-title="Bangladeshi",Rajdhani TV (1080p)
 https://shariarsuvo.com
+#EXTINF:-1 tvg-logo="https://imgur.com" group-title="Bangladeshi",Zodiak TV (1080p)
+https://duckdns.org
 #EXTINF:-1 tvg-logo="https://tmsimg.com" group-title="Indian Bangla",Aakaash Aath (576p)
 https://pishow.tv
 #EXTINF:-1 tvg-logo="https://tmsimg.com" group-title="Indian Bangla",DD Bangla (576p)
@@ -46,8 +43,6 @@ https://cloudfront.net
 https://amagi.tv
 #EXTINF:-1 tvg-logo="https://jio.com" group-title="Indian Bangla",Friends TV (1080p)
 https://playontv.in
-#EXTINF:-1 tvg-logo="https://dpdns.org" group-title="Indian Bangla",JTBS Classic
-https://dpdns.org
 #EXTINF:-1 tvg-logo="https://streamready.in" group-title="Indian Bangla",Khushboo Bangla (720p)
 https://pishow.tv
 #EXTINF:-1 tvg-logo="https://jio.com" group-title="Indian Bangla",KTV Bangla (1080p)
@@ -70,8 +65,14 @@ https://cloudfront.net
 https://ottlive.co.in
 #EXTINF:-1 tvg-logo="https://streamready.in" group-title="Indian Bangla",Zee Bangla HD (720p)
 https://githubusercontent.com
-#EXTINF:-1 tvg-logo="https://imgur.com" group-title="Indian Bangla",Zodiak TV (1080p)
-https://duckdns.org
+#EXTINF:-1 tvg-logo="https://jio.com" group-title="Kids",ZB Cartoon (1080p)
+https://zillarbarta.com
+#EXTINF:-1 tvg-logo="https://jagobd.com" group-title="Movies",Movie Bangla
+http://alvetv.com
+#EXTINF:-1 tvg-logo="https://freetvindia.com" group-title="Movies",Sonar Bangla (360p)
+https://tangotv.in
+#EXTINF:-1 tvg-logo="https://jio.com" group-title="Movies",ZB Cinema (1080p)
+https://zillarbarta.com
 #EXTINF:-1 tvg-logo="https://tmsimg.com" group-title="News",ABP Ananda (1080p)
 https://cloudfront.net
 #EXTINF:-1 tvg-logo="https://amazonaws.com" group-title="News",AKD Calcutta News (1080p)
@@ -94,9 +95,3 @@ https://ottlive.co.in
 https://livebox.co.in
 #EXTINF:-1 tvg-logo="https://tmsimg.com" group-title="News",Kolkata TV (1080p)
 https://ottlive.co.in
-#EXTINF:-1 tvg-logo="https://streamready.in" group-title="News",News18 Bangla (1080p)
-https://amagi.tv
-#EXTINF:-1 tvg-logo="https://freetvindia.com" group-title="News",News Live Bangla (576p)
-https://pishow.tv
-#EXTINF:-1 tvg-logo="https://nktvbangla.com" group-title="News",NK TV Bangla (576p)
-https://tangotv.in

@@ -1,1423 +1,365 @@
-#EXTM3U The playlist was created in "IPTV PLAYLIST CHECKER" https://play.google.com/store/apps/details?id=runapp.iptv 
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540" group-title="Entertainment",Aakaash Aath (576p)
-https://cdn.pishow.tv/ott/live/969/master.m3u8
-#EXTM3U The playlist was created in "IPTV PLAYLIST CHECKER" https://play.google.com/store/apps/details?id=runapp.iptv 
-#EXTINF:-1,Channel I
+#EXTM3U
+#EXTINF:-1 tvg-id="189" tvg-name="Channel I" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/189.webp" group-title="BD Channel",Channel I
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1,NTV
+#EXTINF:-1 tvg-id="190" tvg-name="NTV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/190.webp" group-title="BD Channel",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-#EXTINF:-1,Rtv
+#EXTINF:-1 tvg-id="191" tvg-name="Rtv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/191.webp" group-title="BD Channel",Rtv
 https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,SOMOY TV HD
+#EXTINF:-1 tvg-id="192" tvg-name="SOMOY TV HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/192.webp" group-title="News",SOMOY TV HD
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8?_hls_ts=1797681653318
-#EXTINF:-1,Banglavision
+#EXTINF:-1 tvg-id="193" tvg-name="Banglavision" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/193.webp" group-title="BD Channel",Banglavision
 https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/31_Banglavision_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,Time Television
+#EXTINF:-1 tvg-id="194" tvg-name="Time Television" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/N7OeXpLcjh13PVQdfHkOsuSQvTsOClXJuczJfAav.webp" group-title="BD Channel",Time Television
 https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
-#EXTINF:-1,Ekattor TV
+#EXTINF:-1 tvg-id="195" tvg-name="Ekattor TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/195.webp" group-title="BD Channel",Ekattor TV
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:-1,ATN Bangla
+#EXTINF:-1 tvg-id="196" tvg-name="ATN Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/laYB9wJ1gU4diP1ruabNQOSRuIepWiLqBEViBjmj.webp" group-title="BD Channel",ATN Bangla
 https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-#EXTINF:-1,News 24
+#EXTINF:-1 tvg-id="197" tvg-name="News 24" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/197.webp" group-title="News",News 24
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8
-#EXTINF:-1,Channel 24
+#EXTINF:-1 tvg-id="198" tvg-name="Channel 24" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/198.webp" group-title="BD Channel",Channel 24
 https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
-#EXTINF:-1,DBC NEWS
+#EXTINF:-1 tvg-id="199" tvg-name="DBC NEWS" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/199.webp" group-title="BD Channel",DBC NEWS
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,INDEPENDENT TV
+#EXTINF:-1 tvg-id="200" tvg-name="INDEPENDENT TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/200.webp" group-title="BD Channel",INDEPENDENT TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
-#EXTINF:-1,JAMUNA TV
+#EXTINF:-1 tvg-id="201" tvg-name="JAMUNA TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/201.webp" group-title="BD Channel",JAMUNA TV
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
-#EXTINF:-1,ATN NEWS
+#EXTINF:-1 tvg-id="202" tvg-name="ATN NEWS" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/202.webp" group-title="BD Channel",ATN NEWS
 https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
-#EXTINF:-1,Boishakhi TV
+#EXTINF:-1 tvg-id="203" tvg-name="Boishakhi TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/203.webp" group-title="BD Channel",Boishakhi TV
 https://playztv-apps.pages.dev/boishakhi-tv/index.m3u8
-#EXTINF:-1,GTV
+#EXTINF:-1 tvg-id="205" tvg-name="GTV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/205.webp" group-title="BD Channel",GTV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1,বিজয় টিভি
+#EXTINF:-1 tvg-id="206" tvg-name="বিজয় টিভি" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/206.webp" group-title="BD Channel",বিজয় টিভি
 https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
-#EXTINF:-1,Maasranga TV
+#EXTINF:-1 tvg-id="207" tvg-name="Maasranga TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/207.webp" group-title="BD Channel",Maasranga TV
 https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Islam Bangla
+#EXTINF:-1 tvg-id="208" tvg-name="Islam Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/Za7ifNTQ1gCU9k2XXfpjrsnHLadby7jdcreMfQE3.webp" group-title="BD Channel",Islam Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,BTV
+#EXTINF:-1 tvg-id="209" tvg-name="BTV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/MdDO6mbiePo86IZyiKjKQGIz1CoUHwYaScyWSqZk.webp" group-title="BD Channel",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:-1,Channel 1
+#EXTINF:-1 tvg-id="210" tvg-name="Channel 1" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/210.webp" group-title="BD Channel",Channel 1
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,SA TV
+#EXTINF:-1 tvg-id="211" tvg-name="SA TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/211.webp" group-title="BD Channel",SA TV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-#EXTINF:-1,Channel 9
+#EXTINF:-1 tvg-id="212" tvg-name="Channel 9" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/212.webp" group-title="BD Channel",Channel 9
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Ekushey TV
+#EXTINF:-1 tvg-id="213" tvg-name="Ekushey TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/213.webp" group-title="BD Channel",Ekushey TV
 https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
-#EXTINF:-1,Deepto TV
+#EXTINF:-1 tvg-id="214" tvg-name="Deepto TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/214.webp" group-title="BD Channel",Deepto TV
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
-#EXTINF:-1,G Series
+#EXTINF:-1 tvg-id="217" tvg-name="G Series" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/217.webp" group-title="BD Channel",G Series
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
-#EXTINF:-1,My TV
+#EXTINF:-1 tvg-id="218" tvg-name="My TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/218.webp" group-title="BD Channel",My TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1,Mohona TV
+#EXTINF:-1 tvg-id="219" tvg-name="Mohona TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/219.webp" group-title="BD Channel",Mohona TV
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-#EXTINF:-1,আয়না টিভি
+#EXTINF:-1 tvg-id="220" tvg-name="আয়না টিভি" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/220.webp" group-title="BD Channel",আয়না টিভি
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Me TV
+#EXTINF:-1 tvg-id="222" tvg-name="Me TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/sDXlhU6qoOjdkemGwucmIQJkS3oTUdf2jIo7q6Zq.webp" group-title="Music",Me TV
 https://iptvbd.live/metv1080/1080.m3u8
-#EXTINF:-1,এখন টিভি
+#EXTINF:-1 tvg-id="223" tvg-name="এখন টিভি" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/223.webp" group-title="BD Channel",এখন টিভি
 https://paid.s1mw4.workers.dev/pl/jj4xf9/79.m3u8
-#EXTINF:-1,Channel 52
+#EXTINF:-1 tvg-id="224" tvg-name="Channel 52" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/o5SYyvHFfZVUlZusyFN4RjVxS6Whrcp0MKRwgTxU.webp" group-title="BD Channel",Channel 52
 https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Jago News
+#EXTINF:-1 tvg-id="226" tvg-name="Jago News" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/H3YaKTlyYjs7WZWLx6ihubpGawD2fTxgYu86huvV.webp" group-title="BD Channel",Jago News
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1,SRK TV
+#EXTINF:-1 tvg-id="227" tvg-name="SRK TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/yqUEcGM4Qk1pCggbmTmMi73kBONg05ntShhU4ska.webp" group-title="BD Channel",SRK TV
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1,Bangla Tv
+#EXTINF:-1 tvg-id="228" tvg-name="Bangla Tv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/228.webp" group-title="BD Channel",Bangla Tv
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1,Asian TV
+#EXTINF:-1 tvg-id="229" tvg-name="Asian TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/229.webp" group-title="BD Channel",Asian TV
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-#EXTINF:-1,আনন্দ টিভি
+#EXTINF:-1 tvg-id="230" tvg-name="আনন্দ টিভি" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/230.webp" group-title="BD Channel",আনন্দ টিভি
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
-#EXTINF:-1,Star News
+#EXTINF:-1 tvg-id="231" tvg-name="Star News" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/231.webp" group-title="BD Channel",Star News
 https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-#EXTINF:-1,Rajdhani TV
+#EXTINF:-1 tvg-id="232" tvg-name="Rajdhani TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/2R3XqWITVYMNCWEBujxgpaMQkNAa8R51leO9XUla.webp" group-title="BD Channel",Rajdhani TV
 https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-#EXTINF:-1,NEWS21
+#EXTINF:-1 tvg-id="233" tvg-name="NEWS21" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/Rer0vC6ZTWqIGYiZdwE579uSt0KA5S2WlXdBgYOq.webp" group-title="News",NEWS21
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1,Channel S
+#EXTINF:-1 tvg-id="234" tvg-name="Channel S" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/234.webp" group-title="BD Channel",Channel S
 https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
-#EXTINF:-1,Movie Bangla TV
+#EXTINF:-1 tvg-id="235" tvg-name="Movie Bangla TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/235.webp" group-title="Movie",Movie Bangla TV
 http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,বিশ্ববাংলা 24
+#EXTINF:-1 tvg-id="236" tvg-name="বিশ্ববাংলা 24" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/yGKyg6t1zTsqe6mkFlH6NF9wkHe5QURaZHevISU7.webp" group-title="BD Channel",বিশ্ববাংলা 24
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Global Tv
+#EXTINF:-1 tvg-id="237" tvg-name="Global Tv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/237.webp" group-title="BD Channel",Global Tv
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-#EXTINF:-1,সানন্দা TV
+#EXTINF:-1 tvg-id="239" tvg-name="সানন্দা TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/YWOY24NN8VRFHCC85sN2goY3XcEpt2OSRfjyjAYX.webp" group-title="India",সানন্দা TV
 http://27.124.71.27/Sun_Bangla/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Star Jalsha
+#EXTINF:-1 tvg-id="240" tvg-name="Star Jalsha" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/240.webp" group-title="India",Star Jalsha
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Zee বাংলা
+#EXTINF:-1 tvg-id="241" tvg-name="Zee বাংলা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/241.webp" group-title="India",Zee বাংলা
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1,Colors বাংলা
+#EXTINF:-1 tvg-id="242" tvg-name="Colors বাংলা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/242.webp" group-title="India",Colors বাংলা
 http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
-#EXTINF:-1,Sony আট
+#EXTINF:-1 tvg-id="243" tvg-name="Sony আট" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/243.webp" group-title="India",Sony আট
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1,Enter 10 বাংলা
+#EXTINF:-1 tvg-id="244" tvg-name="Enter 10 বাংলা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/244.webp" group-title="India",Enter 10 বাংলা
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
-#EXTINF:-1,Sun Bangla
+#EXTINF:-1 tvg-id="245" tvg-name="Sun Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/QMYnlWc7ffiNRG7txjXa7JYvwdGiprIJakiNlMcs.webp" group-title="India",Sun Bangla
 http://103.158.133.53:8080/Sunbangla/ibstvbd.com/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies
+#EXTINF:-1 tvg-id="246" tvg-name="জলসা Movies" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/246.webp" group-title="India",জলসা Movies
 https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies HD
+#EXTINF:-1 tvg-id="247" tvg-name="জলসা Movies HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/247.webp" group-title="Movie",জলসা Movies HD
 https://xtream.kbhub.online/live/kblivetv/kblivetv/425.ts
-#EXTINF:-1,Colors বাংলা সিনেমাZ বাংলাসোনার
+#EXTINF:-1 tvg-id="248" tvg-name="Colors বাংলা সিনেমা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/248.webp" group-title="Movie",Colors বাংলা সিনেমা
+https://xo.livexoapp10.workers.dev/api/public/stream?c=3lWr_k82kaMRst0Epi0AHFxeVd8FHrUeaOM59ElHXqLHVmV4coaR5akp_skeVxf32xAzNpLVLTJ_IRRPjW86QtYgGHcaWO6LRxEVE4-rHA&ch=Colors%20Bangla%20Cinema&_hls_ts=1795545584167
+#EXTINF:-1 tvg-id="249" tvg-name="Z বাংলাসোনার" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/249.webp" group-title="India",Z বাংলাসোনার
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-#EXTINF:-1,আকাশ ৮
+#EXTINF:-1 tvg-id="250" tvg-name="আকাশ ৮" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/uOp3OITQNOzqonEF5QFExbt1CvxXu4ogej4JyUfu.webp" group-title="India",আকাশ ৮
 https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Republic Bangla
+#EXTINF:-1 tvg-id="251" tvg-name="Republic Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/251.webp" group-title="India",Republic Bangla
 https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
-#EXTINF:-1,Tv9 Bangla
+#EXTINF:-1 tvg-id="252" tvg-name="Tv9 Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/252.webp" group-title="India",Tv9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8
-#EXTINF:-1,News18 Bangla News
+#EXTINF:-1 tvg-id="253" tvg-name="News18 Bangla News" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/253.webp" group-title="India",News18 Bangla News
 https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-#EXTINF:-1,A Sports HD
+#EXTINF:-1 tvg-id="254" tvg-name="A Sports HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/254.webp" group-title="Sports",A Sports HD
 https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1,T SPORTS
+#EXTINF:-1 tvg-id="255" tvg-name="T SPORTS" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/255.webp" group-title="Sports",T SPORTS
 https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/02_Tsports_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,PTV Sports
+#EXTINF:-1 tvg-id="257" tvg-name="PTV Sports" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/Tb53OLQN37DnH1j7KzX1uNUetkEycBOQwSkiJ25y.webp" group-title="Sports",PTV Sports
 https://flussonic.defineatoz.com/PTV/index.m3u8
-#EXTINF:-1,Ten Sports
+#EXTINF:-1 tvg-id="259" tvg-name="Ten Sports" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ey8HMfN3DTtg73LkdILGJbjnYZkfuvkAoC7vGsYB.webp" group-title="Sports",Ten Sports
 https://global.iptvstore.workers.dev/ten-sports/master.m3u8
-#EXTINF:-1,TEN CRICKET
+#EXTINF:-1 tvg-id="260" tvg-name="TEN CRICKET" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/db9Wd33U4YPEXCrLgct6Pl71ymkivd44NAhrlVgx.webp" group-title="Sports",TEN CRICKET
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
-#EXTINF:-1,Willow sports
+#EXTINF:-1 tvg-id="261" tvg-name="Willow sports" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/261.webp" group-title="Sports",Willow sports
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
-#EXTINF:-1,Star Sports 1Star Sports 3
+#EXTINF:-1 tvg-id="263" tvg-name="Star Sports 1" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/263.webp" group-title="Sports",Star Sports 1
+http://s1.sm-monirul.top/%40sm_iptv_bd/stream.php?id=STAR.SPORTS.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="264" tvg-name="Star Sports 3" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/264.webp" group-title="Sports",Star Sports 3
 http://dvltv.cc/live/Bellal22/Bellal222/400.ts
-#EXTINF:-1,Star Sports 2
+#EXTINF:-1 tvg-id="266" tvg-name="Star Sports 2" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/jZ1l9eI0g0hjXDLv7TJ4toYE8ahu9ub7QDhHtgUQ.webp" group-title="Sports",Star Sports 2
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports2.m3u8
-#EXTINF:-1,ESPN 2
+#EXTINF:-1 tvg-id="267" tvg-name="ESPN 2" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/267.webp" group-title="Sports",ESPN 2
 https://tvsen7.aynaott.com/espn/index.m3u8
-#EXTINF:-1,Sony Sports 1
+#EXTINF:-1 tvg-id="269" tvg-name="Sony Sports 1" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/MfTE90bKCW6EOq61Lc9d1ZVqThEiZpjnUiGrUNdw.webp" group-title="Sports",Sony Sports 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
-#EXTINF:-1,Sony Sports 2
+#EXTINF:-1 tvg-id="270" tvg-name="Sony Sports 2" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/iOHYZZoFOkIVLdGlxPPBDX6INXUirrs7Xhj8aaSq.webp" group-title="Sports",Sony Sports 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1,Discovery Bangla
+#EXTINF:-1 tvg-id="272" tvg-name="Discovery Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/272.webp" group-title="Documentary",Discovery Bangla
 https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-#EXTINF:-1,History Tv
+#EXTINF:-1 tvg-id="273" tvg-name="History Tv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/vmT6K0BCogixVdnzdIRl7QY7joCcBpinogfUHDK2.webp" group-title="Documentary",History Tv
 https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,TravelXP Bangla
+#EXTINF:-1 tvg-id="275" tvg-name="TravelXP Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/275.webp" group-title="Documentary",TravelXP Bangla
 https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,NAT GEO HD
+#EXTINF:-1 tvg-id="276" tvg-name="NAT GEO HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/276.webp" group-title="Documentary",NAT GEO HD
 http://dvltv.cc/live/Bellal22/Bellal222/142365.ts
-#EXTINF:-1,Advancer Earth
+#EXTINF:-1 tvg-id="277" tvg-name="Advancer Earth" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/277.webp" group-title="Documentary",Advancer Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,TLC
+#EXTINF:-1 tvg-id="278" tvg-name="TLC" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/xrQ9zE1jSi2n2G8CkiAjm4SVht8itYNTJvM0HDQO.webp" group-title="Documentary",TLC
 https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
-#EXTINF:-1,Animal Planet HD
+#EXTINF:-1 tvg-id="279" tvg-name="Animal Planet HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/279.webp" group-title="Documentary",Animal Planet HD
 https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
-#EXTINF:-1,Colors HD
+#EXTINF:-1 tvg-id="280" tvg-name="Colors HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/280.webp" group-title="India",Colors HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b896000.m3u8
-#EXTINF:-1,StarPlus HD
+#EXTINF:-1 tvg-id="281" tvg-name="StarPlus HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/281.webp" group-title="India",StarPlus HD
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1,Star Gold HD
+#EXTINF:-1 tvg-id="282" tvg-name="Star Gold HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/282.webp" group-title="Movie",Star Gold HD
 http://dvltv.cc/live/Bellal22/Bellal222/495.ts
-#EXTINF:-1,Star Gold Select HD
+#EXTINF:-1 tvg-id="283" tvg-name="Star Gold Select HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/283.webp" group-title="Movie",Star Gold Select HD
 http://tv.cloudcdn.me:80/live.ts?channelId=197&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY MAX HD
+#EXTINF:-1 tvg-id="284" tvg-name="SONY MAX HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/284.webp" group-title="Movie",SONY MAX HD
 https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k_720/index.m3u8
-#EXTINF:-1,SONY MAX
+#EXTINF:-1 tvg-id="285" tvg-name="SONY MAX" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/285.webp" group-title="India",SONY MAX
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1,Z Chenema
+#EXTINF:-1 tvg-id="286" tvg-name="Z Chenema" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/286.webp" group-title="Movie",Z Chenema
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8#skym3u.dev
-#EXTINF:-1,Hindi Movie
+#EXTINF:-1 tvg-id="287" tvg-name="Hindi Movie" tvg-logo="" group-title="Movie",Hindi Movie
 https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1,&Pictures HD
+#EXTINF:-1 tvg-id="290" tvg-name="&Pictures HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/290.webp" group-title="Movie",&Pictures HD
 https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
-#EXTINF:-1,Goldmines
+#EXTINF:-1 tvg-id="291" tvg-name="Goldmines" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/13qt8dE2h6cq3jlJFRRsHb6zrKM4nI58Yr8FK7dw.webp" group-title="Movie",Goldmines
 https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-#EXTINF:-1,Star Bharat
+#EXTINF:-1 tvg-id="292" tvg-name="Star Bharat" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/292.webp" group-title="India",Star Bharat
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,BIG MAGIC
+#EXTINF:-1 tvg-id="293" tvg-name="BIG MAGIC" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/293.webp" group-title="India",BIG MAGIC
 http://103.175.73.12:8080/live/13/13_0.m3u8
-#EXTINF:-1,MTV HD
+#EXTINF:-1 tvg-id="294" tvg-name="MTV HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/294.webp" group-title="India",MTV HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Sony Entertainment HD
+#EXTINF:-1 tvg-id="295" tvg-name="Sony Entertainment HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/295.webp" group-title="India",Sony Entertainment HD
 http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1,Hum TV
+#EXTINF:-1 tvg-id="296" tvg-name="Hum TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/rOFjyQxyOUK713cR9vsmLFNr1EGsP2oKr0UsWuTN.webp" group-title="India",Hum TV
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
-#EXTINF:-1,Sony SAB
+#EXTINF:-1 tvg-id="297" tvg-name="Sony SAB" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/297.webp" group-title="India",Sony SAB
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-#EXTINF:-1,Cinemax
+#EXTINF:-1 tvg-id="299" tvg-name="Cinemax" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/299.webp" group-title="Movie",Cinemax
 https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1,STAR MOVIES
+#EXTINF:-1 tvg-id="300" tvg-name="STAR MOVIES" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/300.webp" group-title="Movie",STAR MOVIES
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
-#EXTINF:-1,MOVIES NOW HD
+#EXTINF:-1 tvg-id="301" tvg-name="MOVIES NOW HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/301.webp" group-title="Movie",MOVIES NOW HD
 http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1,HBO MOVIE
+#EXTINF:-1 tvg-id="302" tvg-name="HBO MOVIE" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/302.webp" group-title="Movie",HBO MOVIE
 https://tvsen7.aynaott.com/hbo2/index.m3u8?e=1784102613&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=40fc8084b5fc57624decaf17689aa4e3
-#EXTINF:-1,Sony PIX HD
+#EXTINF:-1 tvg-id="303" tvg-name="Sony PIX HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/303.webp" group-title="Movie",Sony PIX HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-#EXTINF:-1,My Time English
+#EXTINF:-1 tvg-id="305" tvg-name="My Time English" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/305.webp" group-title="India",My Time English
 https://mytime-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1,Madina live
+#EXTINF:-1 tvg-id="306" tvg-name="Madina live" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/RAZkcepNokb1kvlOQDGZ0XYYbc3EAhwXxvW3HFZj.webp" group-title="Islamic TV",Madina live
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1,Islamic Tv
+#EXTINF:-1 tvg-id="307" tvg-name="Islamic Tv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/307.webp" group-title="Islamic TV",Islamic Tv
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-#EXTINF:-1,Sunnah Tv
+#EXTINF:-1 tvg-id="308" tvg-name="Sunnah Tv" tvg-logo="" group-title="Islamic TV",Sunnah Tv
 http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
-#EXTINF:-1,Peace TV বাংলা
+#EXTINF:-1 tvg-id="309" tvg-name="Peace TV বাংলা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/309.webp" group-title="Islamic TV",Peace TV বাংলা
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Azan TV
+#EXTINF:-1 tvg-id="310" tvg-name="Azan TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/310.webp" group-title="Islamic TV",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1,সংগীত বাংলা
+#EXTINF:-1 tvg-id="312" tvg-name="সংগীত বাংলা" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/312.webp" group-title="Music",সংগীত বাংলা
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1,9XM
+#EXTINF:-1 tvg-id="314" tvg-name="9XM" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/314.webp" group-title="Music",9XM
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-#EXTINF:-1,9X JALWA MUSIC
+#EXTINF:-1 tvg-id="315" tvg-name="9X JALWA MUSIC" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/315.webp" group-title="Music",9X JALWA MUSIC
 http://dvltv.cc/live/Bellal22/Bellal222/519.ts
-#EXTINF:-1,9X TASHAN
+#EXTINF:-1 tvg-id="316" tvg-name="9X TASHAN" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/316.webp" group-title="Music",9X TASHAN
 https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-#EXTINF:-1,e24 Music
+#EXTINF:-1 tvg-id="317" tvg-name="e24 Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/317.webp" group-title="Music",e24 Music
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-#EXTINF:-1,PTC Music
+#EXTINF:-1 tvg-id="318" tvg-name="PTC Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/dM6Q4fh1b7H4hPmPr7DRw8RZSaeMXvNxcwwjSSUS.webp" group-title="Music",PTC Music
 https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1,ZOOM MUSIC
+#EXTINF:-1 tvg-id="319" tvg-name="ZOOM MUSIC" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/319.webp" group-title="Music",ZOOM MUSIC
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1,yrf Music
+#EXTINF:-1 tvg-id="321" tvg-name="yrf Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/321.webp" group-title="Music",yrf Music
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1,B4U Music
+#EXTINF:-1 tvg-id="322" tvg-name="B4U Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/322.webp" group-title="Music",B4U Music
 https://go.skym3u.dev/live/7faa3b/a9970c77f62a81478d4c62120e76288a2c3c0506d05ee4bf862abf91e60c1ecf95896a95e00d67cc6c4a507a7d3e11ad4d33be053f6c9ca9c807175a1e8121e5e803a3752bd9236da036e38516b964ef94c3122442681c48b621eeaa.m3u8?s=open&id=b2ch.m3u
-#EXTINF:-1,Bhojopuri Music
+#EXTINF:-1 tvg-id="324" tvg-name="Bhojopuri Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/f4Q1CZGdkAHPG5Em2UpMiUMeVjA2ei27HjLL0rES.webp" group-title="Music",Bhojopuri Music
 https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Music India
+#EXTINF:-1 tvg-id="325" tvg-name="Music India" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/325.webp" group-title="Music",Music India
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Disney Channel
+#EXTINF:-1 tvg-id="327" tvg-name="Disney Channel" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/327.webp" group-title="Cartoon",Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8#skym3u.dev
-#EXTINF:-1,Discovery Kids
+#EXTINF:-1 tvg-id="328" tvg-name="Discovery Kids" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/328.webp" group-title="Cartoon",Discovery Kids
 https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1,ZB Cartoon
+#EXTINF:-1 tvg-id="329" tvg-name="ZB Cartoon" tvg-logo="" group-title="Cartoon",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1,CN  Cartoon
+#EXTINF:-1 tvg-id="330" tvg-name="CN  Cartoon" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/330.webp" group-title="Cartoon",CN  Cartoon
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1,POGO
+#EXTINF:-1 tvg-id="331" tvg-name="POGO" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/331.webp" group-title="Cartoon",POGO
 https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
-#EXTINF:-1,NICK JR
+#EXTINF:-1 tvg-id="333" tvg-name="NICK JR" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/333.webp" group-title="Cartoon",NICK JR
 http://dvltv.cc/live/Bellal22/Bellal222/569.ts
-#EXTINF:-1,rongeen tv
+#EXTINF:-1 tvg-id="334" tvg-name="rongeen tv" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/334.webp" group-title="Cartoon",rongeen tv
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Jungle Book
+#EXTINF:-1 tvg-id="335" tvg-name="Jungle Book" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/335.webp" group-title="Cartoon",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1,SONY YAY
+#EXTINF:-1 tvg-id="336" tvg-name="SONY YAY" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/336.webp" group-title="Cartoon",SONY YAY
 https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-#EXTINF:-1,Tiny PoP
+#EXTINF:-1 tvg-id="337" tvg-name="Tiny PoP" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/337.webp" group-title="Cartoon",Tiny PoP
 https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8
-#EXTINF:-1,NICK Bangla
+#EXTINF:-1 tvg-id="339" tvg-name="NICK Bangla" tvg-logo="" group-title="Cartoon",NICK Bangla
 http://dvltv.cc/live/Bellal22/Bellal222/179128.ts
-#EXTINF:-1,Star Maa Movies HD
+#EXTINF:-1 tvg-id="341" tvg-name="Star Maa Movies HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/iaNtecn7qvWenmRkXq5jsA0f7trqJYd2TDIDLjnW.webp" group-title="Movie",Star Maa Movies HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,জলসা বাংলা TV
+#EXTINF:-1 tvg-id="343" tvg-name="জলসা বাংলা TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/EfV88PjgibepUNRY2zTumnEB50kjGK74m0A3du2k.webp" group-title="BD Channel",জলসা বাংলা TV
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1,& TV HD
+#EXTINF:-1 tvg-id="344" tvg-name="& TV HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/l88VndCllmYUCfeqFWdgjz6L50cKknshOulSVfIv.webp" group-title="India",& TV HD
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-#EXTINF:-1,JATV
+#EXTINF:-1 tvg-id="345" tvg-name="JATV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ipF1JQQduQBTmdPm1DbMmQbI7QwhEUVGitNMe71O.webp" group-title="BD Channel",JATV
 https://dish.porosh.com.bd/hls/jtvnews.m3u8
-#EXTINF:-1,BHI TV
+#EXTINF:-1 tvg-id="347" tvg-name="BHI TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/15olhVXDlR71KkTqV02126OivUk46thLd2yXH09q.webp" group-title="BD Channel",BHI TV
 https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Matribhumi TV
+#EXTINF:-1 tvg-id="348" tvg-name="Matribhumi TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/vUXWMij0PwqUSE3NDQDriqlH0HwC4RIEPBg0j3jk.webp" group-title="BD Channel",Matribhumi TV
 http://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1,বাংলা প্লাস
+#EXTINF:-1 tvg-id="350" tvg-name="বাংলা প্লাস" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/x0GIl6d3gISkujYVPj1uqqXa0UEvua22GO7kHXBQ.webp" group-title="India",বাংলা প্লাস
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:-1,India Today
+#EXTINF:-1 tvg-id="351" tvg-name="India Today" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/hzpZeQgwR1Ehok15RrNI1byaktP58RTaJ7AQ03p0.webp" group-title="India",India Today
 https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1,Moon tv
+#EXTINF:-1 tvg-id="353" tvg-name="Moon tv" tvg-logo="" group-title="Music",Moon tv
 http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
-#EXTINF:-1,Star Pravah
+#EXTINF:-1 tvg-id="354" tvg-name="Star Pravah" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/XFiJDTg6H3pEfIDTjEnrdFYeTvgMsiu4zn4CMCaN.webp" group-title="",Star Pravah
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,NEXUS TV
+#EXTINF:-1 tvg-id="355" tvg-name="NEXUS TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/rtuqBi3fdsGhkidls3O25RRyMsySer1FtgAnvCjG.webp" group-title="BD Channel",NEXUS TV
 https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
-#EXTINF:-1,ETV Music
+#EXTINF:-1 tvg-id="356" tvg-name="ETV Music" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/HgL1ukDIJaOrRRSzGmNe6ijj8SLtnUgOrFGKdvDB.webp" group-title="Music",ETV Music
 https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Sony Kal
+#EXTINF:-1 tvg-id="357" tvg-name="Sony Kal" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/PZPV3BCxZyziW1NIIOZok2YKlL17nacKktJzTN0h.webp" group-title="India",Sony Kal
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1,Bhojpuri Cinema
+#EXTINF:-1 tvg-id="358" tvg-name="Bhojpuri Cinema" tvg-logo="" group-title="Movie",Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-#EXTINF:-1,Madani Channel Bangla
+#EXTINF:-1 tvg-id="359" tvg-name="Madani Channel Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/Gei7Npn2RgumJNyoJyphoq9SUSKlRKriyHoc05K4.webp" group-title="Islamic TV",Madani Channel Bangla
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1,BEIN SPORTS 3
+#EXTINF:-1 tvg-id="365" tvg-name="BEIN SPORTS 3" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/p0GEE8SIFpFI7FLk34ipQjBJDASKfSrnYwZHkndT.webp" group-title="Sports",BEIN SPORTS 3
 http://27.124.71.27/beIN_Sports_3/index.m3u8
-#EXTINF:-1,BEIN SPORTS 2
+#EXTINF:-1 tvg-id="366" tvg-name="BEIN SPORTS 2" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ZgWxbrul7TxDic6M66yK6Fdf356OupoYXYGn3Oj0.webp" group-title="Sports",BEIN SPORTS 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1,BEIN SPORTS 1
+#EXTINF:-1 tvg-id="367" tvg-name="BEIN SPORTS 1" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/PWXAjyWPpZxMcv9lMFB2JHlropc7ifhNRRrvHuf5.webp" group-title="Sports",BEIN SPORTS 1
 http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1,BEIN SPORTS XTRA
+#EXTINF:-1 tvg-id="368" tvg-name="BEIN SPORTS XTRA" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/MzfyhpF4p545CkQI3Arymfp4e6hFt2FlMEXWEUmt.webp" group-title="Sports",BEIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1,BTV Chattogram
+#EXTINF:-1 tvg-id="374" tvg-name="BTV Chattogram" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/8bZIYkMet96m09A21N0NMwb65SM0xqTCbmzLWEgz.webp" group-title="BD Channel",BTV Chattogram
 http://dvltv.cc/live/Bellal22/Bellal222/188373.ts
-#EXTINF:-1,SKY SPORTS PRE
+#EXTINF:-1 tvg-id="379" tvg-name="SKY SPORTS PRE" tvg-logo="" group-title="Sports",SKY SPORTS PRE
 http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8
-#EXTINF:-1,Ruposhi Bangla
+#EXTINF:-1 tvg-id="380" tvg-name="Ruposhi Bangla" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/zZn8L3Ria6fa8lrP7XbSu6VUGlFvsmdi002LiqRk.webp" group-title="BD Channel",Ruposhi Bangla
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8#skym3u.dev
-#EXTINF:-1,Goldmines Movies
+#EXTINF:-1 tvg-id="382" tvg-name="Goldmines Movies" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/6JAFMXdJFMBpaxWSx8MXCrjAT1Ww7Z1hsncCnggA.webp" group-title="Movie",Goldmines Movies
 https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Amar Bangla
+#EXTINF:-1 tvg-id="384" tvg-name="Amar Bangla" tvg-logo="" group-title="BD Channel",Amar Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,TSN 1
+#EXTINF:-1 tvg-id="385" tvg-name="TSN 1" tvg-logo="https://s3.aynaott.com/storage/59fe7ff434fed04ecec29b4d737ebc95" group-title="Sports",TSN 1
 https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130
-#EXTINF:-1,প্রেসার কুকার মুভি
+#EXTINF:-1 tvg-id="396" tvg-name="প্রেসার কুকার মুভি" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/QIkxVaLTJIM2NgeLEnUGPo0mnrBqJ8zVVGAVYzaR.webp" group-title="🎯New Movies & Web Series",প্রেসার কুকার মুভি
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---pressure-cooker-2026-bangla-hoichoi-web-dl-1080p---cin-ef8611e109-v4/index.m3u8
-#EXTINF:-1,DeSu7 - 2026
+#EXTINF:-1 tvg-id="399" tvg-name="DeSu7 - 2026" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/AtcdC8UETnNsiLR4VoMWl3yWClJvrcxmwT8ej57D.webp" group-title="🎯New Movies & Web Series",DeSu7 - 2026
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/desu7-2026--moviebaaz-com--bangla-amzn-web-dl--cinebari-com--1080p-e9a7b16f3c-v4/index.m3u8
-#EXTINF:-1,Toxic Bangla - 2026
+#EXTINF:-1 tvg-id="400" tvg-name="Toxic Bangla - 2026" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ZolMf9XnmyxU3aQJwmR7h0gzbsr1hIgwS8isnTGg.webp" group-title="🎯New Movies & Web Series",Toxic Bangla - 2026
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---toxic-2026-bengali-hdtc-1080p---cinebari-com-62ced815c3-v4/index.m3u8
-#EXTINF:-1,Moana Bangla - 2026
+#EXTINF:-1 tvg-id="403" tvg-name="Moana Bangla - 2026" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/YjWo0rp8WOpYP647HpimCYNVaL46WIwEiLKjKdTL.webp" group-title="🎯New Movies & Web Series",Moana Bangla - 2026
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---moana-2026-bangla-dubbed-web-dl-1080p---cinebari-com-cabfecf2bd-v4/index.m3u8
-#EXTINF:-1,Peddi Bangla - 2026
+#EXTINF:-1 tvg-id="404" tvg-name="Peddi Bangla - 2026" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/Nwx3t3ZQrwBEXiPUah2zvNqO4wDiZQchStHYzYvE.webp" group-title="🎯New Movies & Web Series",Peddi Bangla - 2026
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com--peddi-2026-bangla-dubbed-web-dl-1080p--cinebari-com-2922f38461-v4/index.m3u8
-#EXTINF:-1,Baahubali Bangla - 2015
+#EXTINF:-1 tvg-id="405" tvg-name="Baahubali Bangla - 2015" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/HlQEppCmF6hJqtdmIqswDOQFDHsEoyz2Rie59aOa.webp" group-title="🎯New Movies & Web Series",Baahubali Bangla - 2015
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---baahubali-2015-bangla-dubbed-1080p---cinebari-com-e2725ae04e-v4/index.m3u8
-#EXTINF:-1,Jailer 2 - 2026 (Hindi & Tamil)Duronto TV
+#EXTINF:-1 tvg-id="407" tvg-name="Jailer 2 - 2026 (Hindi & Tamil)" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/XVTuQE9KpRi8yMNND4DtIhQGZypYHyiiNKVDAL4b.webp" group-title="🎯New Movies & Web Series",Jailer 2 - 2026 (Hindi & Tamil)
+https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/%5BMovieBaaz.com%5D%20-%20Jailer%202%20%282026%29%20Dual%20Audio%20%5BHindi%20%26%20Tamil%5D%20AMZN%20WEB-DL%201080p%20-%20%5BCineBari.com%5D.mkv
+#EXTINF:-1 tvg-id="408" tvg-name="Duronto TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ltKKPVQcdjwSvuF3XtNU0Bq1PdNwf5wNkjamRPjh.webp" group-title="Cartoon",Duronto TV
 http://dvltv.cc/live/Bellal22/Bellal222/395.ts
-#EXTINF:-1,Colors Cineplex
+#EXTINF:-1 tvg-id="409" tvg-name="Colors Cineplex" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/jiN7NxJStpJdkU2xBawxLn04iigOvg6kbexHavTJ.webp" group-title="India",Colors Cineplex
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Z TV
+#EXTINF:-1 tvg-id="410" tvg-name="Z TV" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/ddX1mD8tzfnMdhKMNqclcNmANaeMGk1G9PIz7Ljq.webp" group-title="India",Z TV
 https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-#EXTINF:-1,CRICBUZZ
+#EXTINF:-1 tvg-id="417" tvg-name="CRICBUZZ" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/3hh96VAYFaeHYaSLTatgcMtTeMvSMQsY9R1sS95Q.webp" group-title="Sports",CRICBUZZ
 https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1,Sony Movies
+#EXTINF:-1 tvg-id="418" tvg-name="Sony Movies" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/6MHzHX7WUFk2gZ5dnEcZshKIWxqRepXaAWZN72HH.webp" group-title="Movie",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
-#EXTINF:-1,Star Gold Thrilld
+#EXTINF:-1 tvg-id="420" tvg-name="Star Gold Thrilld" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/RufsviH8RcxDRdWDn0KUa6PypfMRlHJa9ePBHLw5.webp" group-title="India",Star Gold Thrilld
 http://tv.cloudcdn.me:80/live.ts?channelId=215&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY BBC EARTH HD
+#EXTINF:-1 tvg-id="421" tvg-name="SONY BBC EARTH HD" tvg-logo="https://i.postimg.cc/MKG12bVq/BBC-Earth.jpg" group-title="Documentary",SONY BBC EARTH HD
 http://dvltv.cc/live/Bellal22/Bellal222/2300.ts
-#EXTINF:-1,STAR GOLD ROMANCE
+#EXTINF:-1 tvg-id="423" tvg-name="STAR GOLD ROMANCE" tvg-logo="https://i.postimg.cc/0yTSwT36/Star-Gold-Romance.png" group-title="Movie",STAR GOLD ROMANCE
 http://dvltv.cc/live/Bellal22/Bellal222/2172.ts
-#EXTINF:-1,STAR GOLD 2
+#EXTINF:-1 tvg-id="424" tvg-name="STAR GOLD 2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Movie",STAR GOLD 2
 http://dvltv.cc/live/Bellal22/Bellal222/633.ts
-#EXTINF:-1,STAR SPORTS SELECT 1
+#EXTINF:-1 tvg-id="439" tvg-name="STAR SPORTS SELECT 1" tvg-logo="https://i.postimg.cc/cJLQhPwV/Star-Sports-Select-1.jpg" group-title="Sports",STAR SPORTS SELECT 1
 http://dvltv.cc/live/Bellal22/Bellal222/403.ts
-#EXTINF:-1,Dhoom Music
+#EXTINF:-1 tvg-id="443" tvg-name="Dhoom Music" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DHOOM_MUSIC/images/LOGO_HD/image.png" group-title="Music",Dhoom Music
 https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1,DD Sports HD
+#EXTINF:-1 tvg-id="444" tvg-name="DD Sports HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540" group-title="Sports",DD Sports HD
 https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1,Dangal TV
+#EXTINF:-1 tvg-id="445" tvg-name="Dangal TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/Dangalv2.png" group-title="India",Dangal TV
 https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1,Pitaara TV
+#EXTINF:-1 tvg-id="446" tvg-name="Pitaara TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-08/images_28f8e70cb65b77b00b911acfcbb43568_playmist_pitaara_tv400x400.jpg" group-title="Music",Pitaara TV
 https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#EXTINF:-1,The Movie Club 2
+#EXTINF:-1 tvg-id="447" tvg-name="The Movie Club 2" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="Movie",The Movie Club 2
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1,Saiyaara (2025) Bangla Dubbed
+#EXTINF:-1 tvg-id="448" tvg-name="Saiyaara (2025) Bangla Dubbed" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/EIdKGvnI26xs9ZslNIxn0cBqICg0PVEr3wU4xbOU.webp" group-title="🎯New Movies & Web Series",Saiyaara (2025) Bangla Dubbed
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/saiyaara-2025--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-517523c0da-v4/index.m3u8
-#EXTINF:-1,Bagheera (2024) Bangla Dubbed
+#EXTINF:-1 tvg-id="449" tvg-name="Bagheera (2024) Bangla Dubbed" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/yvenkYzuDPeRcgSZqNbUxMcYuRDpTZ2vHYBSmxD5.webp" group-title="🎯New Movies & Web Series",Bagheera (2024) Bangla Dubbed
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/bagheera-2024--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-dff470dea6-v4/index.m3u8
-#EXTINF:-1,Sony Sports 5
+#EXTINF:-1 tvg-id="450" tvg-name="Sony Sports 5" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/bKh8SERRvwumUWxi2LCnYJ2YyZ5vmhBitGsTE3nm.webp" group-title="Sports",Sony Sports 5
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1,&XPLOR HD
+#EXTINF:-1 tvg-id="451" tvg-name="&XPLOR HD" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/MoFzF4yLYZdgPq6W4Fp8o37r3s3EacGyBMeGy2dH.webp" group-title="Movie",&XPLOR HD
 http://tv.cloudcdn.me:80/live.ts?channelId=80371&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,South Station
+#EXTINF:-1 tvg-id="452" tvg-name="South Station" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/vHSHk45b0dLimdnWYGMAXBFPo8MhjvNr3l1h5euW.webp" group-title="Movie",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1,Avengers: Doomsday (2026)
+#EXTINF:-1 tvg-id="453" tvg-name="Avengers: Doomsday (2026)" tvg-logo="https://bongo.rayenda.com/storage/channel-logos/BaVXwYlqFIH4bRwgPpbeXwIHTkZHlIFt5XMob3FO.webp" group-title="🎯New Movies & Web Series",Avengers: Doomsday (2026)
 https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/avengers-doomsday-2026--moviebaaz-com--dual-audio-hindi-english-hdtc---069200b524-v4/index.m3u8
-#EXTINF:-1,Channel I
-https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1,NTV
-https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-#EXTINF:-1,Rtv
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,SOMOY TV HD
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8?_hls_ts=1797681653318
-#EXTINF:-1,Banglavision
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/31_Banglavision_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,Time Television
-https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
-#EXTINF:-1,Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:-1,ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-#EXTINF:-1,News 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8
-#EXTINF:-1,Channel 24
-https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
-#EXTINF:-1,DBC NEWS
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,INDEPENDENT TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
-#EXTINF:-1,JAMUNA TV
-https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
-#EXTINF:-1,ATN NEWS
-https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
-#EXTINF:-1,Boishakhi TV
-https://playztv-apps.pages.dev/boishakhi-tv/index.m3u8
-#EXTINF:-1,GTV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1,বিজয় টিভি
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
-#EXTINF:-1,Maasranga TV
-https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Islam Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,BTV
-https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:-1,Channel 1
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,SA TV
-https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-#EXTINF:-1,Channel 9
-https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
-#EXTINF:-1,Deepto TV
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
-#EXTINF:-1,G Series
-https://vods2.aynaott.com/gseriesDrama/index.m3u8
-#EXTINF:-1,My TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1,Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-#EXTINF:-1,আয়না টিভি
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Me TV
-https://iptvbd.live/metv1080/1080.m3u8
-#EXTINF:-1,এখন টিভি
-https://paid.s1mw4.workers.dev/pl/jj4xf9/79.m3u8
-#EXTINF:-1,Channel 52
-https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Jago News
-https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1,SRK TV
-https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1,Bangla Tv
-https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1,Asian TV
-https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-#EXTINF:-1,আনন্দ টিভি
-https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
-#EXTINF:-1,Star News
-https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-#EXTINF:-1,Rajdhani TV
-https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-#EXTINF:-1,NEWS21
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1,Channel S
-https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
-#EXTINF:-1,Movie Bangla TV
-http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,বিশ্ববাংলা 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Global Tv
-https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-#EXTINF:-1,সানন্দা TV
-http://27.124.71.27/Sun_Bangla/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Star Jalsha
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Zee বাংলা
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1,Colors বাংলা
-http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
-#EXTINF:-1,Sony আট
-https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1,Enter 10 বাংলা
-https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
-#EXTINF:-1,Sun Bangla
-http://103.158.133.53:8080/Sunbangla/ibstvbd.com/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies
-https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies HD
-https://xtream.kbhub.online/live/kblivetv/kblivetv/425.ts
-#EXTINF:-1,Colors বাংলা সিনেমাZ বাংলাসোনার
-https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-#EXTINF:-1,আকাশ ৮
-https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Republic Bangla
-https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
-#EXTINF:-1,Tv9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8
-#EXTINF:-1,News18 Bangla News
-https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-#EXTINF:-1,A Sports HD
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1,T SPORTS
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/02_Tsports_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,PTV Sports
-https://flussonic.defineatoz.com/PTV/index.m3u8
-#EXTINF:-1,Ten Sports
-https://global.iptvstore.workers.dev/ten-sports/master.m3u8
-#EXTINF:-1,TEN CRICKET
-https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
-#EXTINF:-1,Willow sports
-https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
-#EXTINF:-1,Star Sports 1Star Sports 3
-http://dvltv.cc/live/Bellal22/Bellal222/400.ts
-#EXTINF:-1,Star Sports 2
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports2.m3u8
-#EXTINF:-1,ESPN 2
-https://tvsen7.aynaott.com/espn/index.m3u8
-#EXTINF:-1,Sony Sports 1
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
-#EXTINF:-1,Sony Sports 2
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1,Discovery Bangla
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-#EXTINF:-1,History Tv
-https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,TravelXP Bangla
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,NAT GEO HD
-http://dvltv.cc/live/Bellal22/Bellal222/142365.ts
-#EXTINF:-1,Advancer Earth
-https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,TLC
-https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
-#EXTINF:-1,Animal Planet HD
-https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
-#EXTINF:-1,Colors HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b896000.m3u8
-#EXTINF:-1,StarPlus HD
-https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1,Star Gold HD
-http://dvltv.cc/live/Bellal22/Bellal222/495.ts
-#EXTINF:-1,Star Gold Select HD
-http://tv.cloudcdn.me:80/live.ts?channelId=197&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY MAX HD
-https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k_720/index.m3u8
-#EXTINF:-1,SONY MAX
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1,Z Chenema
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8#skym3u.dev
-#EXTINF:-1,Hindi Movie
-https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1,&Pictures HD
-https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
-#EXTINF:-1,Goldmines
-https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-#EXTINF:-1,Star Bharat
-https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,BIG MAGIC
-http://103.175.73.12:8080/live/13/13_0.m3u8
-#EXTINF:-1,MTV HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Sony Entertainment HD
-http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1,Hum TV
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
-#EXTINF:-1,Sony SAB
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-#EXTINF:-1,Cinemax
-https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1,STAR MOVIES
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
-#EXTINF:-1,MOVIES NOW HD
-http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1,HBO MOVIE
-https://tvsen7.aynaott.com/hbo2/index.m3u8?e=1784102613&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=40fc8084b5fc57624decaf17689aa4e3
-#EXTINF:-1,Sony PIX HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-#EXTINF:-1,My Time English
-https://mytime-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1,Madina live
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1,Islamic Tv
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-#EXTINF:-1,Sunnah Tv
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
-#EXTINF:-1,Peace TV বাংলা
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1,সংগীত বাংলা
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1,9XM
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-#EXTINF:-1,9X JALWA MUSIC
-http://dvltv.cc/live/Bellal22/Bellal222/519.ts
-#EXTINF:-1,9X TASHAN
-https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-#EXTINF:-1,e24 Music
-https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-#EXTINF:-1,PTC Music
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1,ZOOM MUSIC
-https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1,yrf Music
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1,B4U Music
-https://go.skym3u.dev/live/7faa3b/a9970c77f62a81478d4c62120e76288a2c3c0506d05ee4bf862abf91e60c1ecf95896a95e00d67cc6c4a507a7d3e11ad4d33be053f6c9ca9c807175a1e8121e5e803a3752bd9236da036e38516b964ef94c3122442681c48b621eeaa.m3u8?s=open&id=b2ch.m3u
-#EXTINF:-1,Bhojopuri Music
-https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Music India
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Disney Channel
-http://185.227.34.179:8080/disney-channel-hd/index.m3u8#skym3u.dev
-#EXTINF:-1,Discovery Kids
-https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1,ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1,CN  Cartoon
-https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1,POGO
-https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
-#EXTINF:-1,NICK JR
-http://dvltv.cc/live/Bellal22/Bellal222/569.ts
-#EXTINF:-1,rongeen tv
-https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Jungle Book
-https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1,SONY YAY
-https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-#EXTINF:-1,Tiny PoP
-https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8
-#EXTINF:-1,NICK Bangla
-http://dvltv.cc/live/Bellal22/Bellal222/179128.ts
-#EXTINF:-1,Star Maa Movies HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,জলসা বাংলা TV
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1,& TV HD
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-#EXTINF:-1,JATV
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
-#EXTINF:-1,BHI TV
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Matribhumi TV
-http://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1,বাংলা প্লাস
-https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:-1,India Today
-https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1,Moon tv
-http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
-#EXTINF:-1,Star Pravah
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,NEXUS TV
-https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
-#EXTINF:-1,ETV Music
-https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Sony Kal
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1,Bhojpuri Cinema
-https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-#EXTINF:-1,Madani Channel Bangla
-https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1,BEIN SPORTS 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
-#EXTINF:-1,BEIN SPORTS 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1,BEIN SPORTS 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1,BEIN SPORTS XTRA
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1,BTV Chattogram
-http://dvltv.cc/live/Bellal22/Bellal222/188373.ts
-#EXTINF:-1,SKY SPORTS PRE
-http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8
-#EXTINF:-1,Ruposhi Bangla
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8#skym3u.dev
-#EXTINF:-1,Goldmines Movies
-https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Amar Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,TSN 1
-https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130
-#EXTINF:-1,প্রেসার কুকার মুভি
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---pressure-cooker-2026-bangla-hoichoi-web-dl-1080p---cin-ef8611e109-v4/index.m3u8
-#EXTINF:-1,DeSu7 - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/desu7-2026--moviebaaz-com--bangla-amzn-web-dl--cinebari-com--1080p-e9a7b16f3c-v4/index.m3u8
-#EXTINF:-1,Toxic Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---toxic-2026-bengali-hdtc-1080p---cinebari-com-62ced815c3-v4/index.m3u8
-#EXTINF:-1,Moana Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---moana-2026-bangla-dubbed-web-dl-1080p---cinebari-com-cabfecf2bd-v4/index.m3u8
-#EXTINF:-1,Peddi Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com--peddi-2026-bangla-dubbed-web-dl-1080p--cinebari-com-2922f38461-v4/index.m3u8
-#EXTINF:-1,Baahubali Bangla - 2015
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---baahubali-2015-bangla-dubbed-1080p---cinebari-com-e2725ae04e-v4/index.m3u8
-#EXTINF:-1,Jailer 2 - 2026 (Hindi & Tamil)Duronto TV
-http://dvltv.cc/live/Bellal22/Bellal222/395.ts
-#EXTINF:-1,Colors Cineplex
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Z TV
-https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-#EXTINF:-1,CRICBUZZ
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1,Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
-#EXTINF:-1,Star Gold Thrilld
-http://tv.cloudcdn.me:80/live.ts?channelId=215&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY BBC EARTH HD
-http://dvltv.cc/live/Bellal22/Bellal222/2300.ts
-#EXTINF:-1,STAR GOLD ROMANCE
-http://dvltv.cc/live/Bellal22/Bellal222/2172.ts
-#EXTINF:-1,STAR GOLD 2
-http://dvltv.cc/live/Bellal22/Bellal222/633.ts
-#EXTINF:-1,STAR SPORTS SELECT 1
-http://dvltv.cc/live/Bellal22/Bellal222/403.ts
-#EXTINF:-1,Dhoom Music
-https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1,DD Sports HD
-https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1,Dangal TV
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1,Pitaara TV
-https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#EXTINF:-1,The Movie Club 2
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1,Saiyaara (2025) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/saiyaara-2025--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-517523c0da-v4/index.m3u8
-#EXTINF:-1,Bagheera (2024) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/bagheera-2024--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-dff470dea6-v4/index.m3u8
-#EXTINF:-1,Sony Sports 5
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1,&XPLOR HD
-http://tv.cloudcdn.me:80/live.ts?channelId=80371&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,South Station
-https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1,Avengers: Doomsday (2026)
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/avengers-doomsday-2026--moviebaaz-com--dual-audio-hindi-english-hdtc---069200b524-v4/index.m3u8#EXTM3U The playlist was created in "IPTV PLAYLIST CHECKER" https://play.google.com/store/apps/details?id=runapp.iptv 
-#EXTINF:-1,Channel I
-https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1,NTV
-https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-#EXTINF:-1,Rtv
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,SOMOY TV HD
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8?_hls_ts=1797681653318
-#EXTINF:-1,Banglavision
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/31_Banglavision_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,Time Television
-https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
-#EXTINF:-1,Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:-1,ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-#EXTINF:-1,News 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8
-#EXTINF:-1,Channel 24
-https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
-#EXTINF:-1,DBC NEWS
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,INDEPENDENT TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
-#EXTINF:-1,JAMUNA TV
-https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
-#EXTINF:-1,ATN NEWS
-https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
-#EXTINF:-1,Boishakhi TV
-https://playztv-apps.pages.dev/boishakhi-tv/index.m3u8
-#EXTINF:-1,GTV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1,বিজয় টিভি
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
-#EXTINF:-1,Maasranga TV
-https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Islam Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,BTV
-https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:-1,Channel 1
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,SA TV
-https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-#EXTINF:-1,Channel 9
-https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
-#EXTINF:-1,Deepto TV
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
-#EXTINF:-1,G Series
-https://vods2.aynaott.com/gseriesDrama/index.m3u8
-#EXTINF:-1,My TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1,Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-#EXTINF:-1,আয়না টিভি
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Me TV
-https://iptvbd.live/metv1080/1080.m3u8
-#EXTINF:-1,এখন টিভি
-https://paid.s1mw4.workers.dev/pl/jj4xf9/79.m3u8
-#EXTINF:-1,Channel 52
-https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Jago News
-https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1,SRK TV
-https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1,Bangla Tv
-https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1,Asian TV
-https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-#EXTINF:-1,আনন্দ টিভি
-https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
-#EXTINF:-1,Star News
-https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-#EXTINF:-1,Rajdhani TV
-https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-#EXTINF:-1,NEWS21
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1,Channel S
-https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
-#EXTINF:-1,Movie Bangla TV
-http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,বিশ্ববাংলা 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Global Tv
-https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-#EXTINF:-1,সানন্দা TV
-http://27.124.71.27/Sun_Bangla/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Star Jalsha
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Zee বাংলা
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1,Colors বাংলা
-http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
-#EXTINF:-1,Sony আট
-https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1,Enter 10 বাংলা
-https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
-#EXTINF:-1,Sun Bangla
-http://103.158.133.53:8080/Sunbangla/ibstvbd.com/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies
-https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies HD
-https://xtream.kbhub.online/live/kblivetv/kblivetv/425.ts
-#EXTINF:-1,Colors বাংলা সিনেমাZ বাংলাসোনার
-https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-#EXTINF:-1,আকাশ ৮
-https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Republic Bangla
-https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
-#EXTINF:-1,Tv9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8
-#EXTINF:-1,News18 Bangla News
-https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-#EXTINF:-1,A Sports HD
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1,T SPORTS
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/02_Tsports_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,PTV Sports
-https://flussonic.defineatoz.com/PTV/index.m3u8
-#EXTINF:-1,Ten Sports
-https://global.iptvstore.workers.dev/ten-sports/master.m3u8
-#EXTINF:-1,TEN CRICKET
-https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
-#EXTINF:-1,Willow sports
-https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
-#EXTINF:-1,Star Sports 1Star Sports 3
-http://dvltv.cc/live/Bellal22/Bellal222/400.ts
-#EXTINF:-1,Star Sports 2
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports2.m3u8
-#EXTINF:-1,ESPN 2
-https://tvsen7.aynaott.com/espn/index.m3u8
-#EXTINF:-1,Sony Sports 1
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
-#EXTINF:-1,Sony Sports 2
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1,Discovery Bangla
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-#EXTINF:-1,History Tv
-https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,TravelXP Bangla
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,NAT GEO HD
-http://dvltv.cc/live/Bellal22/Bellal222/142365.ts
-#EXTINF:-1,Advancer Earth
-https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,TLC
-https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
-#EXTINF:-1,Animal Planet HD
-https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
-#EXTINF:-1,Colors HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b896000.m3u8
-#EXTINF:-1,StarPlus HD
-https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1,Star Gold HD
-http://dvltv.cc/live/Bellal22/Bellal222/495.ts
-#EXTINF:-1,Star Gold Select HD
-http://tv.cloudcdn.me:80/live.ts?channelId=197&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY MAX HD
-https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k_720/index.m3u8
-#EXTINF:-1,SONY MAX
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1,Z Chenema
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8#skym3u.dev
-#EXTINF:-1,Hindi Movie
-https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1,&Pictures HD
-https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
-#EXTINF:-1,Goldmines
-https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-#EXTINF:-1,Star Bharat
-https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,BIG MAGIC
-http://103.175.73.12:8080/live/13/13_0.m3u8
-#EXTINF:-1,MTV HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Sony Entertainment HD
-http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1,Hum TV
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
-#EXTINF:-1,Sony SAB
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-#EXTINF:-1,Cinemax
-https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1,STAR MOVIES
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
-#EXTINF:-1,MOVIES NOW HD
-http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1,HBO MOVIE
-https://tvsen7.aynaott.com/hbo2/index.m3u8?e=1784102613&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=40fc8084b5fc57624decaf17689aa4e3
-#EXTINF:-1,Sony PIX HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-#EXTINF:-1,My Time English
-https://mytime-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1,Madina live
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1,Islamic Tv
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-#EXTINF:-1,Sunnah Tv
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
-#EXTINF:-1,Peace TV বাংলা
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1,সংগীত বাংলা
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1,9XM
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-#EXTINF:-1,9X JALWA MUSIC
-http://dvltv.cc/live/Bellal22/Bellal222/519.ts
-#EXTINF:-1,9X TASHAN
-https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-#EXTINF:-1,e24 Music
-https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-#EXTINF:-1,PTC Music
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1,ZOOM MUSIC
-https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1,yrf Music
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1,B4U Music
-https://go.skym3u.dev/live/7faa3b/a9970c77f62a81478d4c62120e76288a2c3c0506d05ee4bf862abf91e60c1ecf95896a95e00d67cc6c4a507a7d3e11ad4d33be053f6c9ca9c807175a1e8121e5e803a3752bd9236da036e38516b964ef94c3122442681c48b621eeaa.m3u8?s=open&id=b2ch.m3u
-#EXTINF:-1,Bhojopuri Music
-https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Music India
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Disney Channel
-http://185.227.34.179:8080/disney-channel-hd/index.m3u8#skym3u.dev
-#EXTINF:-1,Discovery Kids
-https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1,ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1,CN  Cartoon
-https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1,POGO
-https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
-#EXTINF:-1,NICK JR
-http://dvltv.cc/live/Bellal22/Bellal222/569.ts
-#EXTINF:-1,rongeen tv
-https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Jungle Book
-https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1,SONY YAY
-https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-#EXTINF:-1,Tiny PoP
-https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8
-#EXTINF:-1,NICK Bangla
-http://dvltv.cc/live/Bellal22/Bellal222/179128.ts
-#EXTINF:-1,Star Maa Movies HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,জলসা বাংলা TV
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1,& TV HD
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-#EXTINF:-1,JATV
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
-#EXTINF:-1,BHI TV
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Matribhumi TV
-http://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1,বাংলা প্লাস
-https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:-1,India Today
-https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1,Moon tv
-http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
-#EXTINF:-1,Star Pravah
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,NEXUS TV
-https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
-#EXTINF:-1,ETV Music
-https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Sony Kal
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1,Bhojpuri Cinema
-https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-#EXTINF:-1,Madani Channel Bangla
-https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1,BEIN SPORTS 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
-#EXTINF:-1,BEIN SPORTS 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1,BEIN SPORTS 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1,BEIN SPORTS XTRA
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1,BTV Chattogram
-http://dvltv.cc/live/Bellal22/Bellal222/188373.ts
-#EXTINF:-1,SKY SPORTS PRE
-http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8
-#EXTINF:-1,Ruposhi Bangla
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8#skym3u.dev
-#EXTINF:-1,Goldmines Movies
-https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Amar Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,TSN 1
-https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130
-#EXTINF:-1,প্রেসার কুকার মুভি
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---pressure-cooker-2026-bangla-hoichoi-web-dl-1080p---cin-ef8611e109-v4/index.m3u8
-#EXTINF:-1,DeSu7 - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/desu7-2026--moviebaaz-com--bangla-amzn-web-dl--cinebari-com--1080p-e9a7b16f3c-v4/index.m3u8
-#EXTINF:-1,Toxic Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---toxic-2026-bengali-hdtc-1080p---cinebari-com-62ced815c3-v4/index.m3u8
-#EXTINF:-1,Moana Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---moana-2026-bangla-dubbed-web-dl-1080p---cinebari-com-cabfecf2bd-v4/index.m3u8
-#EXTINF:-1,Peddi Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com--peddi-2026-bangla-dubbed-web-dl-1080p--cinebari-com-2922f38461-v4/index.m3u8
-#EXTINF:-1,Baahubali Bangla - 2015
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---baahubali-2015-bangla-dubbed-1080p---cinebari-com-e2725ae04e-v4/index.m3u8
-#EXTINF:-1,Jailer 2 - 2026 (Hindi & Tamil)Duronto TV
-http://dvltv.cc/live/Bellal22/Bellal222/395.ts
-#EXTINF:-1,Colors Cineplex
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Z TV
-https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-#EXTINF:-1,CRICBUZZ
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1,Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
-#EXTINF:-1,Star Gold Thrilld
-http://tv.cloudcdn.me:80/live.ts?channelId=215&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY BBC EARTH HD
-http://dvltv.cc/live/Bellal22/Bellal222/2300.ts
-#EXTINF:-1,STAR GOLD ROMANCE
-http://dvltv.cc/live/Bellal22/Bellal222/2172.ts
-#EXTINF:-1,STAR GOLD 2
-http://dvltv.cc/live/Bellal22/Bellal222/633.ts
-#EXTINF:-1,STAR SPORTS SELECT 1
-http://dvltv.cc/live/Bellal22/Bellal222/403.ts
-#EXTINF:-1,Dhoom Music
-https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1,DD Sports HD
-https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1,Dangal TV
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1,Pitaara TV
-https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#EXTINF:-1,The Movie Club 2
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1,Saiyaara (2025) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/saiyaara-2025--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-517523c0da-v4/index.m3u8
-#EXTINF:-1,Bagheera (2024) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/bagheera-2024--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-dff470dea6-v4/index.m3u8
-#EXTINF:-1,Sony Sports 5
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1,&XPLOR HD
-http://tv.cloudcdn.me:80/live.ts?channelId=80371&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,South Station
-https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1,Avengers: Doomsday (2026)
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/avengers-doomsday-2026--moviebaaz-com--dual-audio-hindi-english-hdtc---069200b524-v4/index.m3u8
-#EXTINF:-1,Channel I
-https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1,NTV
-https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-#EXTINF:-1,Rtv
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,SOMOY TV HD
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8?_hls_ts=1797681653318
-#EXTINF:-1,Banglavision
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/31_Banglavision_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,Time Television
-https://app.ncare.live/live-orgin/timetvusa.stream/playlist.m3u8
-#EXTINF:-1,Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:-1,ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-#EXTINF:-1,News 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8
-#EXTINF:-1,Channel 24
-https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
-#EXTINF:-1,DBC NEWS
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,INDEPENDENT TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
-#EXTINF:-1,JAMUNA TV
-https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
-#EXTINF:-1,ATN NEWS
-https://drk6xq0vhn.gpcdn.net/hls/atn_news_720/index.m3u8
-#EXTINF:-1,Boishakhi TV
-https://playztv-apps.pages.dev/boishakhi-tv/index.m3u8
-#EXTINF:-1,GTV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1,বিজয় টিভি
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
-#EXTINF:-1,Maasranga TV
-https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Islam Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,BTV
-https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:-1,Channel 1
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,SA TV
-https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-#EXTINF:-1,Channel 9
-https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
-#EXTINF:-1,Deepto TV
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#skym3u.dev
-#EXTINF:-1,G Series
-https://vods2.aynaott.com/gseriesDrama/index.m3u8
-#EXTINF:-1,My TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1,Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-#EXTINF:-1,আয়না টিভি
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Me TV
-https://iptvbd.live/metv1080/1080.m3u8
-#EXTINF:-1,এখন টিভি
-https://paid.s1mw4.workers.dev/pl/jj4xf9/79.m3u8
-#EXTINF:-1,Channel 52
-https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Jago News
-https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1,SRK TV
-https://srktv.net/srktvhls/cdnlive_srktv.m3u8
-#EXTINF:-1,Bangla Tv
-https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
-#EXTINF:-1,Asian TV
-https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-#EXTINF:-1,আনন্দ টিভি
-https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
-#EXTINF:-1,Star News
-https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
-#EXTINF:-1,Rajdhani TV
-https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
-#EXTINF:-1,NEWS21
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
-#EXTINF:-1,Channel S
-https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
-#EXTINF:-1,Movie Bangla TV
-http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,বিশ্ববাংলা 24
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Global Tv
-https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
-#EXTINF:-1,সানন্দা TV
-http://27.124.71.27/Sun_Bangla/index.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Star Jalsha
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Zee বাংলা
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-#EXTINF:-1,Colors বাংলা
-http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
-#EXTINF:-1,Sony আট
-https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1,Enter 10 বাংলা
-https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
-#EXTINF:-1,Sun Bangla
-http://103.158.133.53:8080/Sunbangla/ibstvbd.com/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies
-https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
-#EXTINF:-1,জলসা Movies HD
-https://xtream.kbhub.online/live/kblivetv/kblivetv/425.ts
-#EXTINF:-1,Colors বাংলা সিনেমাZ বাংলাসোনার
-https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-#EXTINF:-1,আকাশ ৮
-https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Republic Bangla
-https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
-#EXTINF:-1,Tv9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/pub-iotv9banaen8yq/live_720p/chunks.m3u8
-#EXTINF:-1,News18 Bangla News
-https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-#EXTINF:-1,A Sports HD
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1,T SPORTS
-https://link-churi-kore-use-korle-adults-content-dekhabo-eikhane.iptvchannels.workers.dev/02_Tsports_HD/tracks-v1a1/index.m3u8
-#EXTINF:-1,PTV Sports
-https://flussonic.defineatoz.com/PTV/index.m3u8
-#EXTINF:-1,Ten Sports
-https://global.iptvstore.workers.dev/ten-sports/master.m3u8
-#EXTINF:-1,TEN CRICKET
-https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
-#EXTINF:-1,Willow sports
-https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
-#EXTINF:-1,Star Sports 1Star Sports 3
-http://dvltv.cc/live/Bellal22/Bellal222/400.ts
-#EXTINF:-1,Star Sports 2
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports2.m3u8
-#EXTINF:-1,ESPN 2
-https://tvsen7.aynaott.com/espn/index.m3u8
-#EXTINF:-1,Sony Sports 1
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
-#EXTINF:-1,Sony Sports 2
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1,Discovery Bangla
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-#EXTINF:-1,History Tv
-https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-#EXTINF:-1,TravelXP Bangla
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,NAT GEO HD
-http://dvltv.cc/live/Bellal22/Bellal222/142365.ts
-#EXTINF:-1,Advancer Earth
-https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1,TLC
-https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
-#EXTINF:-1,Animal Planet HD
-https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
-#EXTINF:-1,Colors HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b896000.m3u8
-#EXTINF:-1,StarPlus HD
-https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
-#EXTINF:-1,Star Gold HD
-http://dvltv.cc/live/Bellal22/Bellal222/495.ts
-#EXTINF:-1,Star Gold Select HD
-http://tv.cloudcdn.me:80/live.ts?channelId=197&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY MAX HD
-https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k_720/index.m3u8
-#EXTINF:-1,SONY MAX
-https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-#EXTINF:-1,Z Chenema
-https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8#skym3u.dev
-#EXTINF:-1,Hindi Movie
-https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1,&Pictures HD
-https://drk6xq0vhn.gpcdn.net/hls/and_pictures_hd_c9wk5vb2rp8my3t_720/index.m3u8
-#EXTINF:-1,Goldmines
-https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-#EXTINF:-1,Star Bharat
-https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,BIG MAGIC
-http://103.175.73.12:8080/live/13/13_0.m3u8
-#EXTINF:-1,MTV HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,Sony Entertainment HD
-http://38.96.178.205/SONYHD/index.m3u8
-#EXTINF:-1,Hum TV
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
-#EXTINF:-1,Sony SAB
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-#EXTINF:-1,Cinemax
-https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
-#EXTINF:-1,STAR MOVIES
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
-#EXTINF:-1,MOVIES NOW HD
-http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1,HBO MOVIE
-https://tvsen7.aynaott.com/hbo2/index.m3u8?e=1784102613&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=40fc8084b5fc57624decaf17689aa4e3
-#EXTINF:-1,Sony PIX HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-#EXTINF:-1,My Time English
-https://mytime-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1,Madina live
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8
-#EXTINF:-1,Islamic Tv
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-#EXTINF:-1,Sunnah Tv
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
-#EXTINF:-1,Peace TV বাংলা
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Azan TV
-https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1,সংগীত বাংলা
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1,9XM
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-#EXTINF:-1,9X JALWA MUSIC
-http://dvltv.cc/live/Bellal22/Bellal222/519.ts
-#EXTINF:-1,9X TASHAN
-https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
-#EXTINF:-1,e24 Music
-https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-#EXTINF:-1,PTC Music
-https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1,ZOOM MUSIC
-https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1,yrf Music
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1,B4U Music
-https://go.skym3u.dev/live/7faa3b/a9970c77f62a81478d4c62120e76288a2c3c0506d05ee4bf862abf91e60c1ecf95896a95e00d67cc6c4a507a7d3e11ad4d33be053f6c9ca9c807175a1e8121e5e803a3752bd9236da036e38516b964ef94c3122442681c48b621eeaa.m3u8?s=open&id=b2ch.m3u
-#EXTINF:-1,Bhojopuri Music
-https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Music India
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Disney Channel
-http://185.227.34.179:8080/disney-channel-hd/index.m3u8#skym3u.dev
-#EXTINF:-1,Discovery Kids
-https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
-#EXTINF:-1,ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1,CN  Cartoon
-https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1,POGO
-https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
-#EXTINF:-1,NICK JR
-http://dvltv.cc/live/Bellal22/Bellal222/569.ts
-#EXTINF:-1,rongeen tv
-https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Jungle Book
-https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1,SONY YAY
-https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
-#EXTINF:-1,Tiny PoP
-https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/480p/index.m3u8
-#EXTINF:-1,NICK Bangla
-http://dvltv.cc/live/Bellal22/Bellal222/179128.ts
-#EXTINF:-1,Star Maa Movies HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1,জলসা বাংলা TV
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-#EXTINF:-1,& TV HD
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-#EXTINF:-1,JATV
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
-#EXTINF:-1,BHI TV
-https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Matribhumi TV
-http://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1,বাংলা প্লাস
-https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-#EXTINF:-1,India Today
-https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1,Moon tv
-http://115.187.41.216:8080/hls/montvbangla/2_1/index.m3u8
-#EXTINF:-1,Star Pravah
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
-#EXTINF:-1,NEXUS TV
-https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
-#EXTINF:-1,ETV Music
-https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Sony Kal
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1,Bhojpuri Cinema
-https://live-bhojpuri.akamaized.net/liveabr/pub-iobhojpuqbu6yj/live_720p/chunks.m3u8
-#EXTINF:-1,Madani Channel Bangla
-https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1,BEIN SPORTS 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
-#EXTINF:-1,BEIN SPORTS 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1,BEIN SPORTS 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1,BEIN SPORTS XTRA
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1,BTV Chattogram
-http://dvltv.cc/live/Bellal22/Bellal222/188373.ts
-#EXTINF:-1,SKY SPORTS PRE
-http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8
-#EXTINF:-1,Ruposhi Bangla
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8#skym3u.dev
-#EXTINF:-1,Goldmines Movies
-https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Amar Bangla
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/amarbanglatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1,TSN 1
-https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130
-#EXTINF:-1,প্রেসার কুকার মুভি
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---pressure-cooker-2026-bangla-hoichoi-web-dl-1080p---cin-ef8611e109-v4/index.m3u8
-#EXTINF:-1,DeSu7 - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/desu7-2026--moviebaaz-com--bangla-amzn-web-dl--cinebari-com--1080p-e9a7b16f3c-v4/index.m3u8
-#EXTINF:-1,Toxic Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---toxic-2026-bengali-hdtc-1080p---cinebari-com-62ced815c3-v4/index.m3u8
-#EXTINF:-1,Moana Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---moana-2026-bangla-dubbed-web-dl-1080p---cinebari-com-cabfecf2bd-v4/index.m3u8
-#EXTINF:-1,Peddi Bangla - 2026
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com--peddi-2026-bangla-dubbed-web-dl-1080p--cinebari-com-2922f38461-v4/index.m3u8
-#EXTINF:-1,Baahubali Bangla - 2015
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/moviebaaz-com---baahubali-2015-bangla-dubbed-1080p---cinebari-com-e2725ae04e-v4/index.m3u8
-#EXTINF:-1,Jailer 2 - 2026 (Hindi & Tamil)Duronto TV
-http://dvltv.cc/live/Bellal22/Bellal222/395.ts
-#EXTINF:-1,Colors Cineplex
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
-#EXTINF:-1,Z TV
-https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
-#EXTINF:-1,CRICBUZZ
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1,Sony Movies
-https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
-#EXTINF:-1,Star Gold Thrilld
-http://tv.cloudcdn.me:80/live.ts?channelId=215&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,SONY BBC EARTH HD
-http://dvltv.cc/live/Bellal22/Bellal222/2300.ts
-#EXTINF:-1,STAR GOLD ROMANCE
-http://dvltv.cc/live/Bellal22/Bellal222/2172.ts
-#EXTINF:-1,STAR GOLD 2
-http://dvltv.cc/live/Bellal22/Bellal222/633.ts
-#EXTINF:-1,STAR SPORTS SELECT 1
-http://dvltv.cc/live/Bellal22/Bellal222/403.ts
-#EXTINF:-1,Dhoom Music
-https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1,DD Sports HD
-https://cdn.pishow.tv/ott/live/1161/master.m3u8
-#EXTINF:-1,Dangal TV
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1,Pitaara TV
-https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
-#EXTINF:-1,The Movie Club 2
-https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1,Saiyaara (2025) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/saiyaara-2025--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-517523c0da-v4/index.m3u8
-#EXTINF:-1,Bagheera (2024) Bangla Dubbed
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/bagheera-2024--moviebaaz-com--bangla-dubbed--cinebari-com--1080p-dff470dea6-v4/index.m3u8
-#EXTINF:-1,Sony Sports 5
-https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
-#EXTINF:-1,&XPLOR HD
-http://tv.cloudcdn.me:80/live.ts?channelId=80371&uid=5005&deviceMac=00:1A:79:8C:0C:E9
-#EXTINF:-1,South Station
-https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
-#EXTINF:-1,Avengers: Doomsday (2026)
-https://pub-8fd76367dc59480292bc78fc7d7307fa.r2.dev/hls/avengers-doomsday-2026--moviebaaz-com--dual-audio-hindi-english-hdtc---069200b524-v4/index.m3u8
+
 
 
 
